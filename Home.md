@@ -30,7 +30,7 @@ The project is split up into 4 parts. One for each use case wiz.,
 3. Voters
 4. Election Manager (aka EM)
 All the functionalities of each module are described in detail below.
-** Candidate:**
+Candidate:
 •	Candidate can register if he doesn’t have an account or login if he has one.
 •	Once the candidate is in his page, he/she can then do operations related to a candidate.
 Edit Details:
