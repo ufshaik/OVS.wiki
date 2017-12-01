@@ -23,14 +23,14 @@ Once in login page, Registration works. To check if it works please log out and 
 > /addcand
 > /addvoter
 
-_**Project Description:**_
+## _**Project Description:**_
 The project is split up into 4 parts. One for each use case wiz.,
 1. Candidate
 2. Party
 3. Voters
 4. Election Manager (aka EM)
 All the functionalities of each module are described in detail below.
-1. Candidate:
+** Candidate:**
 •	Candidate can register if he doesn’t have an account or login if he has one.
 •	Once the candidate is in his page, he/she can then do operations related to a candidate.
 Edit Details:
