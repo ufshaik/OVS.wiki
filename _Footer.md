@@ -1,1 +1,1 @@
-This is a short description of the projects. If you have a comment, please don't ask us.
+This is a short description of the projects. If you have a comment, please don't hesitate to ask us.
